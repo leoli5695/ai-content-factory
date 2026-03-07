@@ -1,0 +1,9 @@
+customtkinter
+requests
+beautifulsoup4
+fake-useragent
+pandas
+openpyxl
+python-docx
+reportlab
+playwright
